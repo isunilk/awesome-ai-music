@@ -36,6 +36,7 @@ Hosted AI music generation services. Most offer web UIs and some expose APIs.
 - [Udio](https://udio.com) — Wide genre support with detailed prompt control.
 - [Stable Audio](https://stableaudio.com) — Stability AI's text-to-audio platform, strong for instrumentals and sound design.
 - [Mubert](https://mubert.com) — API-first generative music service oriented toward developers.
+- [Flow Music AI](https://flowmusicai.pro/) — Generates vocal songs and instrumentals from text prompts or original lyrics, with optional style blending.
 - [Loudly](https://loudly.com) — Background music generator aimed at content creators.
 - [Soundraw](https://soundraw.io) — Customizable AI-generated music for video creators.
 - [Beatoven.ai](https://beatoven.ai) — Mood-based music generation for content.
