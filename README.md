@@ -32,6 +32,7 @@ Hosted AI music generation services. Most offer web UIs and some expose APIs.
 ### Commercial Platforms
 
 - [MusicWave](https://musicwave.ai) — Multi-model AI music platform with stem splitting, audio mastering, voice personas, and commercial licensing built in.
+- [Songifted](https://songifted.com/) — Turns personal memories into a gift song, with editable lyrics and a preview before purchase.
 - [Suno](https://suno.com) — Popular consumer AI music generator, strong vocal synthesis.
 - [Udio](https://udio.com) — Wide genre support with detailed prompt control.
 - [Stable Audio](https://stableaudio.com) — Stability AI's text-to-audio platform, strong for instrumentals and sound design.
