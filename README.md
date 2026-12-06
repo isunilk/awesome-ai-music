@@ -115,6 +115,7 @@ Separate vocals, drums, bass, and other instruments from mixed tracks.
 
 ### Hosted
 
+- [AI Mashup Maker](https://aimashupmaker.com/) — Browser tool that separates vocals from backing tracks for mashups.
 - [MusicWave Stem Splitter](https://www.musicwave.ai) — 2/4/5-stem separation with adjustable quality.
 - [LALAL.AI](https://lalal.ai) — Web-based stem separation service.
 - [Moises](https://moises.ai) — Music practice-oriented separation.
