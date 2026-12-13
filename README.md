@@ -46,6 +46,7 @@ Hosted AI music generation services. Most offer web UIs and some expose APIs.
 
 - [Riffusion](https://riffusion.com) — Real-time spectrogram-based music generation.
 - [MusicGen Web Demo](https://huggingface.co/spaces/facebook/MusicGen) — Hugging Face Spaces demo of Meta's MusicGen.
+- [TinyMusic](https://tinymusic.ai) — Text-to-song AI generator with vocals and instrumentals, free-to-start exports.
 
 ---
 
