@@ -206,6 +206,7 @@ More papers: see [Papers With Code — Music Generation](https://paperswithcode.
 
 ## Tutorials & Guides
 
+- [Ace Data Cloud: Use Suno in n8n](https://docs.acedata.cloud/en/integrations/n8n-suno) — Install the community node, check an existing task and poll a new paid song request.
 - [The Complete Developer's Guide to AI Music Generation](https://musicwave.hashnode.dev) — Comprehensive guide covering models, APIs, pipelines, and integration patterns.
 - [MDN: Web Audio API Guide](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) — Canonical reference for browser audio.
 - [Hugging Face: Run MusicGen Yourself](https://huggingface.co/blog/audioldm2) — Walkthrough for self-hosted music generation.
